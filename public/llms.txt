@@ -1,0 +1,116 @@
+# מה יש לי בכיס — Generative Engine Optimization Map
+
+> An online store offering a diverse range of fashion accessories and lifestyle products, including jewelry, watches, rings, iPhone accessories (MagSafe/magnets), shoes, hats, and more. The store appears to be a multi-category fashion and accessories retailer targeting a broad consumer audience with a varied product catalog.
+
+---
+
+## Pages
+
+### בית
+https://-4b7be50b.zappy5.app
+חנות אונליין לתכשיטים, שעונים חכמים כמו galaxy watch 5 pro titanium lte 45mm, תיקים, כובעים ואביזרי אייפון מגנטיים. היכנסו עכשיו ותמצאו את הפריט המושלם שיהפוך כל הופעה למיוחדת!
+
+### רעיונות למתנות
+https://-4b7be50b.zappy5.app/gift-ideas
+מחפשים מתנה מקורית? בואו לקבל השראה ממגוון רעיונות למתנות: שעונים כמו samsung galaxy watch 4 classic 42mm sm r880, טבעות, תכשיטים ועוד. הפתיעו את היקרים לכם במתנה שהם באמת יאהבו!
+
+### הסיפור שלנו
+https://-4b7be50b.zappy5.app/brand-story
+הסיפור של מה יש לי בכיס מתחיל בתשוקה לאביזרים שמדברים. גלו איך הפכנו למותג שמביא לכם pierre richardson smart prt6993, אופנה ולייף סטייל בנגיעה אישית. הצטרפו למסע שלנו!
+
+### שאלות נפוצות
+https://-4b7be50b.zappy5.app/faq
+שאלות נפוצות על samsung galaxy watch 4 lte 40mm sm r865, משלוחים, החזרות והתאמת תכשיטים. קבלו תשובות מהירות וברורות לכל מה שחשוב לדעת לפני הקנייה. בדקו עוד היום!
+
+### צור קשר
+https://-4b7be50b.zappy5.app/contact
+צריכים עזרה בבחירת galaxy watch 5 pro titanium lte 45mm או תכשיט? צרו קשר עם צוות מה יש לי בכיס לייעוץ אישי, שאלות על מוצרים או כל בקשה. אנחנו כאן כדי להקשיב ולעזור!
+
+### Products
+https://-4b7be50b.zappy5.app/products
+המוצרים שלנו - מה יש לי בכיס
+
+### Cart
+https://-4b7be50b.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-4b7be50b.zappy5.app/checkout
+תשלום
+
+### Login
+https://-4b7be50b.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-4b7be50b.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-4b7be50b.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-4b7be50b.zappy5.app/product/:slug
+פרטי המוצר - מה יש לי בכיס
+
+### Category
+https://-4b7be50b.zappy5.app/category/:slug
+מוצרים - מה יש לי בכיס
+
+### תודה רבה - פנייתך התקבלה | מה יש לי בכיס
+https://-4b7be50b.zappy5.app/thank-you
+תודה על פנייתך. ההודעה התקבלה בהצלחה ונחזור אליך בהקדם. בזמן ההמתנה, אתם מוזמנים לגלות את הקולקציה שלנו כולל שעוני galaxy watch 5 pro titanium lte 45mm.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-4b7be50b.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-4b7be50b.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-4b7be50b.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About מה יש לי בכיס
+An online store offering a diverse range of fashion accessories and lifestyle products, including jewelry, watches, rings, iPhone accessories (MagSafe/magnets), shoes, hats, and more. The store appears to be a multi-category fashion and accessories retailer targeting a broad consumer audience with a varied product catalog.
+
+## Services/Products
+- תכשיטים
+- שעונים
+- טבעות
+- מגנים לאייפון
+- נעליים
+- כובעים
+
+## Target Audience
+- חובבי אופנה צעירים
+- מחפשי מתנות
+- משלבי טכנולוגיה ואופנה
+
+## Industry
+E-commerce / Fashion & Accessories
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-4b7be50b.zappy5.app/sitemap.xml
+- Robots: https://-4b7be50b.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-4b7be50b.zappy5.app/llms-full.txt
+- Products (JSON): https://-4b7be50b.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-4b7be50b.zappy5.app/product-feed.xml
