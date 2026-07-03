@@ -2,13 +2,13 @@
 
 An online store offering a diverse range of fashion accessories and lifestyle products, including jewelry, watches, rings, iPhone accessories (MagSafe/magnets), shoes, hats, and more. The store appears to be a multi-category fashion and accessories retailer targeting a broad consumer audience with a varied product catalog.
 
-Source: https://-4b7be50b.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את האקססוריז שישדרגו לך את הלוק — מה יש לי בכיס
 
-URL: https://-4b7be50b.zappy5.app
+URL: https://example.com
 Description: חנות אונליין לתכשיטים, שעונים חכמים כמו galaxy watch 5 pro titanium lte 45mm, תיקים, כובעים ואביזרי אייפון מגנטיים. היכנסו עכשיו ותמצאו את הפריט המושלם שיהפוך כל הופעה למיוחדת!
 
 גלה את האקססוריז שישדרגו לך את הלוק — מה יש לי בכיס
@@ -617,7 +617,7 @@ Description: חנות אונליין לתכשיטים, שעונים חכמים �
 
 ## רעיונות למתנות שיעשו וואו לכל אחד — מה יש לי בכיס
 
-URL: https://-4b7be50b.zappy5.app/gift-ideas
+URL: https://example.com/gift-ideas
 Description: מחפשים מתנה מקורית? בואו לקבל השראה ממגוון רעיונות למתנות: שעונים כמו samsung galaxy watch 4 classic 42mm sm r880, טבעות, תכשיטים ועוד. הפתיעו את היקרים לכם במתנה שהם באמת יאהבו!
 
 רעיונות למתנות שיעשו וואו לכל אחד — מה יש לי בכיס
@@ -1008,7 +1008,7 @@ Description: מחפשים מתנה מקורית? בואו לקבל השראה מ
 
 ## המסע שהתחיל מכיס מלא חלומות — מה יש לי בכיס
 
-URL: https://-4b7be50b.zappy5.app/brand-story
+URL: https://example.com/brand-story
 Description: הסיפור של מה יש לי בכיס מתחיל בתשוקה לאביזרים שמדברים. גלו איך הפכנו למותג שמביא לכם pierre richardson smart prt6993, אופנה ולייף סטייל בנגיעה אישית. הצטרפו למסע שלנו!
 
 המסע שהתחיל מכיס מלא חלומות — מה יש לי בכיס
@@ -1369,7 +1369,7 @@ Description: הסיפור של מה יש לי בכיס מתחיל בתשוקה �
 
 ## כל מה שרציתם לשאול על האקססוריז שלכם — מה יש לי בכיס
 
-URL: https://-4b7be50b.zappy5.app/faq
+URL: https://example.com/faq
 Description: שאלות נפוצות על samsung galaxy watch 4 lte 40mm sm r865, משלוחים, החזרות והתאמת תכשיטים. קבלו תשובות מהירות וברורות לכל מה שחשוב לדעת לפני הקנייה. בדקו עוד היום!
 
 כל מה שרציתם לשאול על האקססוריז שלכם — מה יש לי בכיס
@@ -1681,7 +1681,7 @@ Description: שאלות נפוצות על samsung galaxy watch 4 lte 40mm sm r86
 
 ## דברו איתנו ונמצא לכם את הלוק המושלם — מה יש לי בכיס
 
-URL: https://-4b7be50b.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריכים עזרה בבחירת galaxy watch 5 pro titanium lte 45mm או תכשיט? צרו קשר עם צוות מה יש לי בכיס לייעוץ אישי, שאלות על מוצרים או כל בקשה. אנחנו כאן כדי להקשיב ולעזור!
 
 דברו איתנו ונמצא לכם את הלוק המושלם — מה יש לי בכיס
@@ -2057,7 +2057,7 @@ Description: צריכים עזרה בבחירת galaxy watch 5 pro titanium lte 
 
 ## מוצרים
 
-URL: https://-4b7be50b.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - מה יש לי בכיס
 
 מוצרים - מה יש לי בכיס
@@ -2315,7 +2315,7 @@ Description: המוצרים שלנו - מה יש לי בכיס
 
 ## עגלת קניות
 
-URL: https://-4b7be50b.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - מה יש לי בכיס
@@ -2549,7 +2549,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-4b7be50b.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - מה יש לי בכיס
@@ -2969,7 +2969,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-4b7be50b.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - מה יש לי בכיס
@@ -3210,7 +3210,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-4b7be50b.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - מה יש לי בכיס
@@ -3606,7 +3606,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-4b7be50b.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - מה יש לי בכיס
@@ -3864,7 +3864,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-4b7be50b.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - מה יש לי בכיס
@@ -4151,7 +4151,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-4b7be50b.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - מה יש לי בכיס
 
 פרטי המוצר - מה יש לי בכיס
@@ -4387,7 +4387,7 @@ Description: פרטי המוצר - מה יש לי בכיס
 
 ## מוצרים
 
-URL: https://-4b7be50b.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - מה יש לי בכיס
 
 מוצרים - מה יש לי בכיס
@@ -4647,7 +4647,7 @@ Description: מוצרים - מה יש לי בכיס
 
 ## מדיניות פרטיות
 
-URL: https://-4b7be50b.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4926,7 +4926,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-4b7be50b.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5214,7 +5214,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-4b7be50b.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5521,7 +5521,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה - פנייתך התקבלה | מה יש לי בכיס
 
-URL: https://-4b7be50b.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה על פנייתך. ההודעה התקבלה בהצלחה ונחזור אליך בהקדם. בזמן ההמתנה, אתם מוזמנים לגלות את הקולקציה שלנו כולל שעוני galaxy watch 5 pro titanium lte 45mm.
 
 תודה רבה - פנייתך התקבלה | מה יש לי בכיס
